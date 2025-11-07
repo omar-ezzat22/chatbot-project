@@ -1,0 +1,7 @@
+gemini_api_key: "AIzaSyAXBgYx9Yq8xsjDhDtBWtBQ9CVuUJauK_0"
+openai_api_key: "" 
+mongo_connection_str: "mongodb+srv://mezotawfik8:i6wJya0ep6oidDb2@cluster0.djawv.mongodb.net/"
+llm_model: "gemini-pro"
+embedding_model: "nomic-embed-text"
+database_name: "knowledge_base"
+collection_name: "documents"

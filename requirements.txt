@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain_community
+faiss-cpu
+pypdf
+google-generativeai>=0.7.0
+langchain-google-genai>=0.1.0
+pyyaml
